@@ -41,3 +41,4 @@ The log lists each texture and model that was not found. Add the game or addon t
 - Automatic shape to mesh conversion can connect 2 unrelated walls together, which needs a quick manual fix in studio
 
 Ask the map's author before you publish a port. Game textures and models belong to their owners.
+Inspired by [khaki](https://www.youtube.com/watch?v=W2lzFy4yHP8)
